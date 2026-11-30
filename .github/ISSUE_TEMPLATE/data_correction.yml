@@ -1,0 +1,36 @@
+name: Data correction
+description: A brand, ingredient, interaction or caution looks wrong
+labels: [data]
+body:
+  - type: input
+    id: brand
+    attributes:
+      label: Brand name
+      placeholder: Panadol Extra
+    validations:
+      required: true
+  - type: input
+    id: strength
+    attributes:
+      label: Strength and form
+      placeholder: 500 mg tablet
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: DRAP label, manufacturer leaflet, WHO or a standard formulary.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I did not copy text from a commercial medicine database.
+          required: true

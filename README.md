@@ -7,6 +7,8 @@
 ![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8.svg)
 ![PWA](https://img.shields.io/badge/PWA-offline-5a0fc8.svg)
 
+**Live:** https://medigyo.vercel.app
+
 Read the ingredient, not just the brand. Medigyo is a medicine pack checker for Pakistan: photograph a pack, and it reads what is inside, warns when two medicines share an ingredient, and flags known interactions — in English, Urdu or Roman Urdu.
 
 ![Medigyo landing page](docs/preview.png)

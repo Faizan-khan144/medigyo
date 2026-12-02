@@ -1,4 +1,11 @@
+# Medigyo
 
+[![CI](https://github.com/Faizan-khan144/medigyo/actions/workflows/ci.yml/badge.svg)](https://github.com/Faizan-khan144/medigyo/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-74B88E.svg)](LICENSE)
+![React 19](https://img.shields.io/badge/React-19-149eca.svg)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)
+![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-38bdf8.svg)
+![PWA](https://img.shields.io/badge/PWA-offline-5a0fc8.svg)
 
 **Live:** https://medigyo.vercel.app
 
